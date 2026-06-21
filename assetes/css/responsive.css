@@ -1,0 +1,15 @@
+
+
+/* ===== RESPONSIVE: MOBILE (768px ebong tar niche) ===== */
+@media (max-width: 768px){
+  .nav-links{ display:none; }      /* desktop menu hide, sidebar e same link gulo ase */
+  .hamburger{ display:flex; }      /* hamburger icon show */
+  .logo{ font-size:18px; }
+  .content{ padding:24px; }
+}
+
+/* ===== DESKTOP: sidebar/overlay lagbe na ===== */
+@media (min-width: 769px){
+  .sidebar{ display:none; }
+  .overlay{ display:none; }
+}
